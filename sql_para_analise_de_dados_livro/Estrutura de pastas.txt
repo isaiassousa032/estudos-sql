@@ -1,0 +1,28 @@
+Estudos_SQL/
+├── .gitignore
+├── README.md
+├── datasets/                 # Arquivos CSV/scripts de criação de tabelas do livro
+├── 01_Analise_com_SQL/       # Introdução e tipos de bancos 
+├── 02_Preparacao_Dados/      # Limpeza, CASE, nulos e casting 
+├── 03_Series_Temporais/      # Tendências e janelas de tempo 
+├── 04_Analise_Coorte/        # Retenção e comportamento de grupos 
+├── 05_Analise_Texto/         # Regex e manipulação de strings 
+├── 06_Detecçao_Anomalias/    # Z-score e valores discrepantes 
+├── 07_Analise_Experimental/  # Testes A/B e significância 
+├── 08_Datasets_Complexos/    # CTEs e organização de código 
+└── 09_Conclusao/             # Análises finais (funil, cesta de compras)
+
+Detalhes Importantes para DataGrip e GitHub
+
+Organização dos Scripts SQL:
+Dentro de cada pasta de capítulo, salve seus arquivos com nomes descritivos (ex: 03_vendas_varejo.sql) em vez de usar apenas os "Consoles" do DataGrip. Isso garante que suas consultas sejam versionadas no GitHub.
+
+Gestão de Datasets:
+O livro utiliza diversos conjuntos de dados, como o de vendas no varejo e o de legisladores. Centralize os scripts DDL (criação de tabelas) e DML (inserção de dados) na pasta datasets/ para facilitar a reconstrução do banco caso você mude de ambiente.
+
+Uso de README.md:
+Utilize o arquivo README.md na raiz para descrever o progresso de seus estudos e os tópicos que você já dominou, como a diferença entre bancos de dados row-store e column-store ou o uso de funções de janela.
+
+Dicas para DataGrip
+- Project Root: Ao abrir o DataGrip, selecione a pasta Estudos_SQL como a raiz do projeto. Isso permite que você navegue por todas as pastas de capítulos diretamente na barra lateral da IDE.
+- SQL Dialect: O livro foca principalmente no PostgreSQL. Configure o dialeto SQL no DataGrip para Postgres para ter o realce de sintaxe e autocompletar corretos.
